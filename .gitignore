@@ -5,3 +5,4 @@ state/
 resources/
 docker-compose.yml
 secrets.yml
+recyclarr-server.lock
