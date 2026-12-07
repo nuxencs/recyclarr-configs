@@ -57,15 +57,15 @@ custom_formats:
       - 2a6039655313bf5dab1e43523b62c374 # MA
     assign_scores_to:
       - name: Golden Popcorn
-      - name: Streaming Optimized
+      - name: WEB-1080p
 
   - trash_ids:
       # HQ Release Groups
       - 5153ec7413d9dae44e24275589b5e944 # BHDStudio
+    score: -10000
     assign_scores_to:
-      - name: Streaming Optimized
       - name: Golden Popcorn
-        score: -10000
+      - name: WEB-1080p
 
   - trash_ids:
       # Custom Repo CFs
@@ -75,6 +75,7 @@ custom_formats:
       - c2f4ff510c8c0449670e0ee0422c7188 # Not Preferred Remux
     assign_scores_to:
       - name: Golden Popcorn
+      - name: WEB-1080p
 
   - trash_ids:
       # Audio
@@ -122,4 +123,4 @@ custom_formats:
     score: 0
     assign_scores_to:
       - name: Golden Popcorn
-      - name: Streaming Optimized
+      - name: WEB-1080p
