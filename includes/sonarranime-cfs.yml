@@ -116,6 +116,7 @@ custom_formats:
   - trash_ids:
       # Unwanted
       - c81bbfb47fed3d5a3ad027d077f889de # Anime BD Tier 08
+      - 44ccbcbc74506f208973e1463b11705f # WiTH AD
     assign_scores_to:
       - name: Anime
         score: -10000
