@@ -5,7 +5,7 @@ radarr:
     delete_old_custom_formats: true
 
     quality_definition:
-      type: movie
+      type: anime
 
     include:
       - config: media-management.yml
@@ -17,7 +17,7 @@ radarr:
     delete_old_custom_formats: true
 
     quality_definition:
-      type: movie
+      type: anime
 
     include:
       - config: media-management.yml
@@ -41,7 +41,7 @@ radarr:
     delete_old_custom_formats: true
 
     quality_definition:
-      type: movie
+      type: anime
 
     include:
       - config: media-management.yml
