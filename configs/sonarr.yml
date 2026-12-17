@@ -5,7 +5,7 @@ sonarr:
     delete_old_custom_formats: true
 
     quality_definition:
-      type: series
+      type: anime
 
     include:
       - config: media-management.yml
@@ -17,7 +17,7 @@ sonarr:
     delete_old_custom_formats: true
 
     quality_definition:
-      type: series
+      type: anime
 
     include:
       - config: media-management.yml
@@ -41,7 +41,7 @@ sonarr:
     delete_old_custom_formats: true
 
     quality_definition:
-      type: series
+      type: anime
 
     include:
       - config: media-management.yml
